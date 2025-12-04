@@ -1,0 +1,19 @@
+{
+  "comments": {
+    "lineComment": "#"
+  },
+  "brackets": [
+  ],
+  "autoClosingPairs": [
+  ],
+  "surroundingPairs": [
+  ],
+  "indentationRules": {
+  },
+  "autoCloseBefore": "",
+  "folding": {
+    "offSide": false
+  },
+  "onEnterRules": [
+  ]
+}
